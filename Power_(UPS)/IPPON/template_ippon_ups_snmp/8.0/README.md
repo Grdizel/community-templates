@@ -5,7 +5,7 @@
 Template for Ippon online UPS with a Network Management Card (NMC), monitored over SNMP.
 It uses the standard UPS-MIB (RFC 1628, `1.3.6.1.2.1.33`) and the Ippon enterprise branch (`1.3.6.1.4.1.935.10.1.1`).
 
-The template was built from real `snmpwalk` output (mib-2 and enterprises) of an Ippon 45xx, 3000 VA, `ON-LINE` model with NMC firmware 3.1.0.0.
+The template was built from real `snmpwalk` output (mib-2 and enterprises) of an  Ippon Smart Winner 3000 , 3000 VA, `ON-LINE` model with NMC firmware 3.1.0.0.
 The meaning of the enterprise OIDs was inferred from the returned values and has not been checked against vendor documentation.
 
 ## Requirements
